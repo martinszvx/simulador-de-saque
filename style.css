@@ -1,0 +1,20 @@
+body{
+    background-color: antiquewhite;
+    font-size: 24px;
+}
+input{
+    background-color: #faebd7;
+    padding: auto;
+    width: 70px;
+    font-size: 24px;
+}
+
+button{
+    background-color: chartreuse;
+    border-radius: 25px;
+    width: 100px;
+    height: 35px;
+    font-size: 24px;
+    padding: auto;
+
+}

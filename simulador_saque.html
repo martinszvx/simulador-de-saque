@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+    <title>Caixa Eletrônico</title>
+</head>
+<body>
+    <div>
+        <h1>Simulador de saque</h1>
+        <p>
+            Saldo em conta: R$ <span id="saldo"></span> 
+        </p>
+        <p>
+            <span>valor do saque:</span>
+             <input type="text" id="valorsaque" min="0">
+        </p>
+        <p>
+            <span id = "mensagem"> </span>
+        </p>
+        <p>
+            <button onclick="realizarsaque()">Sacar</button>
+            
+        </p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
